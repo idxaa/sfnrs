@@ -1,10 +1,10 @@
 {
-  "version": "1.1.8",
-  "publishedAt": "2026-12-06T03:08:01.853Z",
-  "notes": "1. 新增加密自动更新：支持面板手动检测、启动检测与每10分钟自动检测，授权 udk 自动解密替换重启\n2. 仅桌面版处理登录后 form#checkpointForm 自动勾选提交，检测到已登陆立即标记成功",
-  "file": "sfn-v1.1.8.zip.enc",
-  "url": "https://github.com/idxaa/sfnrs/releases/download/v1.1.8/sfn-v1.1.8.zip.enc",
-  "sha256": "e32c19608d4ea994e73dcf92bc1359bcb2bd78fd10ebdd0637b019c622824a7c",
-  "zipSha256": "fb1698ae274512a978bd6f96fe281c6027210e08aa4f61cdd4acb880617fca43",
-  "size": 82608434
+  "version": "1.1.9",
+  "publishedAt": "2026-12-06T03:12:33.565Z",
+  "notes": "测试自动更新升级至 v1.1.9",
+  "file": "sfn-v1.1.9.zip.enc",
+  "url": "https://github.com/idxaa/sfnrs/releases/download/v1.1.9/sfn-v1.1.9.zip.enc",
+  "sha256": "92996c6b3ed559a0cd813b1515667b078ef64a7d4aa040137be0a8406caed8b6",
+  "zipSha256": "2fbe5cf2cc1fbee336a3fad35122b49060cca28eeeb8c1fa845d3ceb11a963b0",
+  "size": 82597609
 }
